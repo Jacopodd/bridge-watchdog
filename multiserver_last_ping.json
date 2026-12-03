@@ -1,8 +1,8 @@
 {
   "service": "multiserver-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2026-12-03T14:15:19Z",
-  "last_ping_unix": 1796307319,
+  "last_ping_utc": "2026-12-03T15:50:51Z",
+  "last_ping_unix": 1796313051,
   "status": "ok",
   "ports": {
     "5500": {
@@ -28,7 +28,7 @@
     },
     "5600": {
       "name": "CAMPOSORIANO",
-      "connected_clients": 2
+      "connected_clients": 7
     },
     "4196": {
       "name": "VIGIT",
