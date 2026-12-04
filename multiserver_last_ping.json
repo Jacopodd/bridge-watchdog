@@ -1,8 +1,8 @@
 {
   "service": "multiserver-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2026-12-04T18:56:02Z",
-  "last_ping_unix": 1796410562,
+  "last_ping_utc": "2026-12-04T19:01:03Z",
+  "last_ping_unix": 1796410863,
   "status": "ok",
   "ports": {
     "5500": {
@@ -32,7 +32,7 @@
     },
     "4196": {
       "name": "VIGIT",
-      "connected_clients": 1
+      "connected_clients": 0
     }
   }
 }
