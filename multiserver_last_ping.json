@@ -1,23 +1,23 @@
 {
   "service": "multiserver-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2026-12-04T06:50:44Z",
-  "last_ping_unix": 1796367044,
+  "last_ping_utc": "2026-12-04T07:02:09Z",
+  "last_ping_unix": 1796367729,
   "status": "ok",
   "ports": {
     "5500": {
       "listening": true,
-      "last_listen_at": "2026-12-03 06:02:33",
+      "last_listen_at": "2026-12-04 06:57:08",
       "last_error": null
     },
     "5600": {
       "listening": true,
-      "last_listen_at": "2026-12-03 06:02:33",
+      "last_listen_at": "2026-12-04 06:57:08",
       "last_error": null
     },
     "4196": {
       "listening": true,
-      "last_listen_at": "2026-12-03 06:02:33",
+      "last_listen_at": "2026-12-04 06:57:08",
       "last_error": null
     }
   },
@@ -28,7 +28,7 @@
     },
     "5600": {
       "name": "CAMPOSORIANO",
-      "connected_clients": 2
+      "connected_clients": 1
     },
     "4196": {
       "name": "VIGIT",
