@@ -1,8 +1,8 @@
 {
   "service": "multiserver-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2026-12-08T18:32:25Z",
-  "last_ping_unix": 1796754745,
+  "last_ping_utc": "2026-12-08T18:37:27Z",
+  "last_ping_unix": 1796755047,
   "status": "ok",
   "ports": {
     "5500": {
