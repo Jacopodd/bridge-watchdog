@@ -1,8 +1,8 @@
 {
   "service": "enea-client-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2026-12-13T15:13:56Z",
-  "last_ping_unix": 1797174836,
+  "last_ping_utc": "2026-12-13T15:18:58Z",
+  "last_ping_unix": 1797175138,
   "status": "ok",
   "client": "ENEA",
   "target": {
