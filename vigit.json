@@ -1,8 +1,8 @@
 {
   "service": "vigit-client-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2026-12-23T04:28:07Z",
-  "last_ping_unix": 1798000087,
+  "last_ping_utc": "2026-12-23T04:33:09Z",
+  "last_ping_unix": 1798000389,
   "status": "ok",
   "client": "VIGIT",
   "target": {
