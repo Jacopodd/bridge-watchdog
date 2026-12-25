@@ -1,8 +1,8 @@
 {
   "service": "camposoriano-client-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2026-12-25T04:37:37Z",
-  "last_ping_unix": 1798173457,
+  "last_ping_utc": "2026-12-25T04:42:38Z",
+  "last_ping_unix": 1798173758,
   "status": "ok",
   "client": "CAMPOSORIANO",
   "target": {
