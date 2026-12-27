@@ -1,8 +1,8 @@
 {
   "service": "multiserver-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2026-12-27T06:23:15Z",
-  "last_ping_unix": 1798352595,
+  "last_ping_utc": "2026-12-27T06:28:16Z",
+  "last_ping_unix": 1798352896,
   "status": "ok",
   "ports": {
     "5500": {
@@ -24,7 +24,7 @@
   "clients": {
     "5500": {
       "name": "ENEA",
-      "connected_clients": 3
+      "connected_clients": 2
     },
     "5600": {
       "name": "CAMPOSORIANO",
