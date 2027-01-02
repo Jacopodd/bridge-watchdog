@@ -1,6 +1,6 @@
 {
   "service": "service-01",
   "host": "bridge-prod-fra1",
-  "last_ping_utc": "2027-01-02T09:12:31Z",
-  "last_ping_unix": 1798881151
+  "last_ping_utc": "2027-01-02T09:17:35Z",
+  "last_ping_unix": 1798881455
 }
